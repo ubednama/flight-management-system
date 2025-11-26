@@ -1,0 +1,21 @@
+{
+  "name": "flight-system-monorepo",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "test": "turbo run test",
+    "lint": "turbo run lint",
+    "format": "prettier --write \"**/*.{ts,tsx,md}\""
+  },
+  "devDependencies": {
+    "turbo": "latest",
+    "prettier": "latest"
+  },
+  "author": "Ubedurrehman Khan",
+  "engines": {
+    "node": ">=16",
+    "pnpm": ">=7"
+  }
+}
